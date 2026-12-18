@@ -1,6 +1,6 @@
 {
-  "updated": "2026-10-20",
-  "note": "Реестр объектов. Поля описаны в README.md. Обновлено по отчёту от 20.10.2026.",
+  "updated": "2026-12-18",
+  "note": "Реестр объектов. Поля описаны в README.md. Обновлено по отчёту от 18.12.2026.",
   "projects": [
     {
       "checked": "2026-10",
@@ -109,7 +109,7 @@
       "who": "Afghan Telecom"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "AF",
         "PK"
@@ -120,6 +120,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Закрытие границы для торговли подтверждено на 12.12.2026"
         }
       ],
       "id": "af-f-pk",
@@ -134,13 +139,17 @@
         {
           "t": "MCIT: Afghan Fiber Optic Ring (UNESCAP)",
           "u": "https://www.unescap.org/sites/default/files/Presentation%20by%20MCIT%20On%20fiber%20connectivity%20in%20Afghanistan.pdf"
+        },
+        {
+          "t": "Profit: border stays closed (12.12.2026)",
+          "u": "https://profit.pakistantoday.com.pk/2026/12/12/pakistans-exports-to-afghanistan-fall-by-dollar13-billion-amid-prolonged-border-closure"
         }
       ],
       "status": "ok",
       "sub": "Торкхам (40 Гбит/с DWDM + 10 SDH) и Спин-Болдак (2 × STM-64)",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Действует; погранпереходы закрыты для торговли с 10.2025",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Действует; погранпереходы закрыты для торговли с 10.2025; на 12.12.2026 граница по-прежнему закрыта для торговли",
       "who": "Afghan Telecom, PTCL"
     },
     {
@@ -195,7 +204,7 @@
       "who": "MCIT, Afghan Telecom; оборудование ZTE, Huawei"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "AF",
         "TM"
@@ -206,6 +215,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Газопровод: укладка завершена; ВОЛС ещё строится"
         }
       ],
       "id": "af-f-tapi",
@@ -224,17 +238,21 @@
         {
           "t": "nCa: Herat talks (08.2026)",
           "u": "https://www.newscentralasia.net/2026/08/11/tapi-pipeline-logistics-and-education-top-turkmen-afghan-talks-in-herat/"
+        },
+        {
+          "t": "Turkmenportal: ВОЛС Серхетабат – Герат строится (25.11.2026)",
+          "u": "https://turkmenportal.com/en/news/107093-avganov-turkmenistans-transit-network-to-reach-20-tbits-capacity-through-three-new-international-backbone-links"
         }
       ],
       "status": "build",
       "sub": "Параллельно газопроводу",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Старт 09.2024; газопровод: 123 км уложено (08.2026)",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Старт 09.2024; газопровод: укладка завершена (12.2026); 25.11.2026 Turkmentelecom: строительство ВОЛС продолжается",
       "who": "Туркменистан, проект TAPI (Türkmengaz)"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "AF",
         "PK"
@@ -245,6 +263,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "То же примечание: продолжение газопровода за Гератом без финансирования"
         }
       ],
       "id": "af-f-tapi2",
@@ -259,13 +282,17 @@
         {
           "t": "TOLOnews: fiber along TAPI",
           "u": "https://tolonews.com/business/fiber-optic-line-will-run-alongside-tapi-mcit"
+        },
+        {
+          "t": "Eurasianet: TAPI beyond Herat unfunded (13.11.2026)",
+          "u": "https://eurasianet.org/tapi-pipeline-construction-may-fulfill-2026-plan"
         }
       ],
       "status": "plan",
       "sub": "5 провинций до Пакистана",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Газопровод дошёл только до Герата",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Газопровод дошёл только до Герата; продолжение к Кандагару — приоритет Туркменистана на 2027, финансирование не определено (Eurasianet, 13.11.2026)",
       "who": "MCIT"
     },
     {
@@ -595,7 +622,7 @@
       "who": "Иранские компании; ТЭО $10 млн с участием Турции"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "AF"
       ],
@@ -605,6 +632,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "План пассажирского поезда Мешхед – Герат и партия на Робат-Парьян"
         }
       ],
       "id": "af-r-khaf",
@@ -627,13 +659,21 @@
         {
           "t": "CACI Analyst: Herat – Mazar railway",
           "u": "https://www.cacianalyst.org/"
+        },
+        {
+          "t": "Ariana: Mashhad–Herat passenger train (14.12.2026)",
+          "u": "https://www.ariananews.af/iran-afghanistans-1st-passenger-train-set-to-launch-in-january/"
+        },
+        {
+          "t": "DID Press: passenger train late December or January (14.12.2026)",
+          "u": "https://en.didpress.com/41937/"
         }
       ],
       "status": "ok",
       "sub": "Иран → граница Шамтиг → Розанак",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Участок 3 — декабрь 2020; грузооборот 03.2025–03.2026 >640 тыс. т",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Участок 3 — декабрь 2020; грузооборот 03.2025–03.2026 >640 тыс. т; 07.12.2026 первая коммерческая партия на Робат-Парьян; пассажирский поезд Мешхед – Герат планируется на конец 12.2026 / январь 2027",
       "who": "Иран (RAI, CDTIC)"
     },
     {
@@ -679,7 +719,7 @@
       "who": "Казахская компания (не названа); проект — Bakhtar; обсуждается СП ж/д КЗ–АФ–ТМ в МФЦА"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "AF"
       ],
@@ -694,6 +734,11 @@
           "at": "2026-10-20T13:40:00Z",
           "by": "Claude",
           "what": "Дата открытия: 28.09.2026"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Первая коммерческая партия на Робат-Парьян; план пассажирского поезда"
         }
       ],
       "id": "af-r-robat",
@@ -712,13 +757,21 @@
         {
           "t": "Rail transport in Afghanistan — Wikipedia",
           "u": "https://en.wikipedia.org/wiki/Rail_transport_in_Afghanistan"
+        },
+        {
+          "t": "Alemarah: first commercial shipment at Rubat Parian (07.12.2026)",
+          "u": "https://www.alemarahenglish.af/first-1000-tonne-commercial-shipment-reaches-rubat-parian-station-via-herat-khaf-railway/"
+        },
+        {
+          "t": "Bakhtar: shipment reaches Rabat-Paryan (08.12.2026)",
+          "u": "https://www.bakhtarnews.af/en/Herat-Khaf-Railway-Reaches-Rabat-Paryan-Station-Boosting-Trade-Prospects"
         }
       ],
       "status": "ok",
       "sub": "Выход к западной окраине Герата",
-      "updatedAt": "2026-10-20T13:40:00Z",
-      "updatedBy": "Claude",
-      "when": "Контракт 12.12.2019; открыт 28.09.2026",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Контракт 12.12.2019; открыт 28.09.2026; 07.12.2026 первая коммерческая партия на Робат-Парьян; пассажирский поезд Мешхед – Герат планируется на конец 12.2026 / январь 2027",
       "who": "Integra Construction KZ (Казахстан)"
     },
     {
@@ -1125,7 +1178,7 @@
       "who": "Исторически СССР; реконструкция USAID, Louis Berger"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "AF",
         "PK"
@@ -1141,6 +1194,11 @@
           "at": "2026-10-20T13:40:00Z",
           "by": "Claude",
           "what": "Добавлена ссылка на стройку второй полосы"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Закрытие перехода Торкхам для торговли подтверждено на 12.12.2026"
         }
       ],
       "id": "af-a-kjt",
@@ -1155,13 +1213,17 @@
         {
           "t": "Afghanistan Ring Road — Wikipedia",
           "u": "https://en.wikipedia.org/wiki/Afghanistan_Ring_Road"
+        },
+        {
+          "t": "Profit: border stays closed (12.12.2026)",
+          "u": "https://profit.pakistantoday.com.pk/2026/12/12/pakistans-exports-to-afghanistan-fall-by-dollar13-billion-amid-prolonged-border-closure"
         }
       ],
       "status": "ok",
       "sub": "Главный выход к Пешавару",
-      "updatedAt": "2026-10-20T13:40:00Z",
-      "updatedBy": "Claude",
-      "when": "Действует; вторая полоса Джелалабад – Торкхам строится (отдельный объект); погранпереход закрыт для торговли с 12.10.2025",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Действует; вторая полоса Джелалабад – Торкхам строится (отдельный объект); погранпереход закрыт для торговли с 12.10.2025; на 12.12.2026 граница по-прежнему закрыта для торговли",
       "who": "—"
     },
     {
@@ -1452,7 +1514,7 @@
       "who": "Arya Khan Afghan Construction (по данным отчёта); 1-й участок 34 км (ADB) остановлен в 2021 на 72,6%"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "AF"
       ],
@@ -1462,6 +1524,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Южный Саланг: три лота, лот 1 — 95% бетона"
         }
       ],
       "id": "af-a-salang",
@@ -1476,13 +1543,17 @@
         {
           "t": "Xinhua: Salang contract (06.2026)",
           "u": "https://english.news.cn/asiapacific/20260623/273cb0728f004218964573b3605bcc4b/c.html"
+        },
+        {
+          "t": "Pajhwok: Salang works before winter (26.11.2026)",
+          "u": "https://pajhwok.com/2026/11/26/sani-orders-completion-of-planned-salang-highway-works-before-winter/"
         }
       ],
       "status": "build",
       "sub": "Южный Саланг, Северный Саланг, Хинджан – Доши",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Контракт 23.06.2026",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Контракт 23.06.2026; 26.11.2026: южный участок 43 км в трёх лотах; лот 1 (13 км) — 95% бетона; лот 3 начат",
       "who": "Частная компания; ранее 3 афганские компании"
     },
     {
@@ -1632,7 +1703,7 @@
       "who": "—"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "PK"
       ],
@@ -1642,6 +1713,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Обсуждён план до 10 Тбит/с, соглашения нет"
         }
       ],
       "id": "pk-f-pcofc",
@@ -1656,13 +1732,17 @@
         {
           "t": "Pakistan-China Fiber Optic Project — Wikipedia",
           "u": "https://en.wikipedia.org/wiki/Pakistan-China_Fiber_Optic_Project"
+        },
+        {
+          "t": "Arab News: capacity plan to 10 Tbit/s discussed (03.12.2026)",
+          "u": "https://www.arabnews.pk/pakistan/pakistan-china-agree-to-further-cooperation-increase-investment-in-digital-infrastructure-3008891"
         }
       ],
       "status": "ok",
       "sub": "Наземный выход Пакистана в Китай",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "С 13.07.2018",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "С 13.07.2018; 03.12.2026 МинИТ Пакистана и China Mobile обсудили план до 10 Тбит/с; соглашения нет",
       "who": "SCO; Huawei, China Telecom"
     },
     {
@@ -1704,7 +1784,7 @@
       "who": "SCO"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "PK"
       ],
@@ -1714,6 +1794,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Уточнена задержка 2Africa: Красное море и форс-мажор ASN"
         }
       ],
       "id": "pk-f-smw6",
@@ -1732,17 +1817,21 @@
         {
           "t": "ProPakistani: SMW-6 onboarding",
           "u": "https://propakistani.pk/2025/11/22/pakistan-is-now-officially-connected-to-one-of-the-worlds-fastest-undersea-cables/"
+        },
+        {
+          "t": "Developing Telecoms: 2Africa Pearls force majeure (03.2026)",
+          "u": "https://developingtelecoms.com/telecom-technology/optical-fixed-networks/19951-2africa-pearls-deployment-on-hold-as-asn-cites-force-majeure-report.html"
         }
       ],
       "status": "build",
       "sub": "Высажены на станции TWA, Хокс-Бей",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Высажены в 2025; SMW-6 в работу в 2026; 2Africa ждёт из-за Красного моря",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Высажены в 2025; SMW-6 в работу в 2026; 2Africa ждёт: Красное море и форс-мажор ASN по участку Pearls в Персидском заливе (03.2026)",
       "who": "Transworld Associates"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "PK"
       ],
@@ -1752,11 +1841,16 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Авария SMW5 и ремонт PEACE; в карточке 7 систем по Dawn, не 9"
         }
       ],
       "id": "pk-f-sub",
       "km": 0,
-      "kmText": "9 систем",
+      "kmText": "7 систем",
       "kz": false,
       "mode": "fiber",
       "money": "Консорциумы",
@@ -1766,13 +1860,21 @@
         {
           "t": "Submarine Networks: Pakistan",
           "u": "https://www.submarinenetworks.com/en/stations/asia/pakistan"
+        },
+        {
+          "t": "Radio Pakistan: PTA confirms SMW5 restored (28.11.2026)",
+          "u": "https://www.radio.gov.pk/28-11-2026/pta-confirms-restoration-of-smw5-submarine-cable-system"
+        },
+        {
+          "t": "MEA Tech Watch: PEACE repair until 10.12.2026",
+          "u": "https://meatechwatch.com/pakistans-peace-cable-under-repair-until-10-december-pta-says/"
         }
       ],
       "status": "ok",
-      "sub": "PTCL: SMW-4, IMEWE, AAE-1; TWA: TW1, SMW-5; Cybernet: PEACE",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "≈13,2 Тбит/с до SMW-6",
+      "sub": "PTCL: SMW-4, IMEWE, AAE-1; TWA: TW1, SMW-5, SMW-6; Cybernet: PEACE. Dawn (11–12.2026) называет эти 7 международных систем",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "≈13,2 Тбит/с до SMW-6; SMW5: авария 18.11.2026, восстановлен 28.11.2026; PEACE: ремонт 01–10.12.2026",
       "who": "PTCL, Transworld Associates, Cybernet"
     },
     {
@@ -1810,7 +1912,7 @@
       "who": "Pakistan Railways"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "PK"
       ],
@@ -1820,6 +1922,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Визит делегации АБР в Хайдарабад; одобрения займа нет"
         }
       ],
       "id": "pk-r-ml1up",
@@ -1838,13 +1945,17 @@
         {
           "t": "ProPakistani: $10 bn ML-1 (07.2026)",
           "u": "https://propakistani.pk/2026/07/01/govt-to-begin-first-phase-of-10-billion-railway-project-next-year/"
+        },
+        {
+          "t": "24NewsHD: ADB team at Hyderabad station (15.12.2026)",
+          "u": "https://www.24newshd.tv/15-Dec-2026/adb-team-visits-hyderabad-railway-station-review-upgradation-m-1-project"
         }
       ],
       "status": "plan",
       "sub": "До 160 км/ч; вся ML-1 1 680 км, ≈$10 млрд",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Старт работ — январь 2027, срок 2,5–3 года",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Старт работ — январь 2027, срок 2,5–3 года; 15.12.2026 делегация АБР посетила Хайдарабад; об одобрении займа не сообщалось",
       "who": "Pakistan Railways; подрядчики не выбраны (рыночные консультации 08.09.2026)"
     },
     {
@@ -1920,7 +2031,7 @@
       "who": "Pakistan Railways"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "PK"
       ],
@@ -1930,6 +2041,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Одобрение CDWP отложено в третий раз; статус оставлен «планируется»"
         }
       ],
       "id": "pk-r-ml3up",
@@ -1944,13 +2060,17 @@
         {
           "t": "Dawn: Reko Diq loan for ML-3 (06.2026)",
           "u": "https://www.dawn.com/news/2011499/390m-reko-diq-bridge-loan-for-ml-3"
+        },
+        {
+          "t": "ProPakistani: ML-3 approval delayed again (15.11.2026)",
+          "u": "https://propakistani.pk/2026/11/15/pakistan-delays-1-billion-ml-3-project-yet-again/"
         }
       ],
       "status": "plan",
       "sub": "11 новых станций Спезанд – Тафтан",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Фаза I 2026–2030, фаза II 2031–2033",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Одобрение CDWP отложено в третий раз (15.11.2026) из-за финансирования и возможной смены порта вывоза на Гвадар; бридж-кредит Reko Diq $390 млн под вопросом",
       "who": "Pakistan Railways; консультант — СП во главе с Zeeruk International"
     },
     {
@@ -1988,7 +2108,7 @@
       "who": "NHA; реконструкции — китайские подрядчики"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "PK"
       ],
@@ -1998,6 +2118,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "План кредита Exim Bank $1,1 млрд; в карточке 1-я фаза по-прежнему 82 км"
         }
       ],
       "id": "pk-a-kkhre",
@@ -2005,24 +2130,28 @@
       "kmText": "241 (1-я фаза 82)",
       "kz": false,
       "mode": "road",
-      "money": "≈$2 млрд, Китай — 85%",
+      "money": "≈$2 млрд, Китай — 85%; первая фаза — $1,1 млрд (план)",
       "name": "ККШ: перенос трассы Такот – Райкот",
       "route": "Такот – Райкот",
       "sources": [
         {
           "t": "Tribune: China to fund KKH realignment",
           "u": "https://tribune.com.pk/story/2569225/china-agrees-to-fund-kkh-realignment"
+        },
+        {
+          "t": "Profit: $1.1bn Exim Bank loan sought for KKH phase 1 (05.12.2026)",
+          "u": "https://profit.pakistantoday.com.pk/2026/12/05/pakistan-eyes-dollar11-billion-chinese-financing-for-karakoram-highway-at-upcoming-cpec-meeting"
         }
       ],
       "status": "plan",
       "sub": "Участок затапливается плотиной Диамер-Бхаша",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Одобрено 27.09.2025",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Одобрено 27.09.2025; 05.12.2026: Пакистан рассчитывает подписать кредит Exim Bank Китая на $1,1 млрд для первой фазы 102 км на 15-м заседании СКС CPEC в конце декабря",
       "who": "Не выбран; тендер поэтапно"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "PK",
         "AF"
@@ -2038,6 +2167,11 @@
           "at": "2026-10-20T13:40:00Z",
           "by": "Claude",
           "what": "Статус: заморожено (стройка не начата)"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Переход Торкхам закрыт для торговли на 12.12.2026"
         }
       ],
       "id": "pk-a-kpec",
@@ -2056,13 +2190,17 @@
         {
           "t": "Dawn: Peshawar–Torkham motorway may be revamped",
           "u": "https://www.dawn.com/news/2010134"
+        },
+        {
+          "t": "Profit: border stays closed (12.12.2026)",
+          "u": "https://profit.pakistantoday.com.pk/2026/12/12/pakistans-exports-to-afghanistan-fall-by-dollar13-billion-amid-prolonged-border-closure"
         }
       ],
       "status": "stalled",
       "sub": "Khyber Pass Economic Corridor",
-      "updatedAt": "2026-10-20T13:40:00Z",
-      "updatedBy": "Claude",
-      "when": "Работы не начаты; заём реструктурируют на 3 лота, срок займа продлевают; цель ввода — 05.2029",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Работы не начаты; заём реструктурируют на 3 лота, срок займа продлевают; цель ввода — 05.2029; на 12.12.2026 граница по-прежнему закрыта для торговли",
       "who": "NHA и правительство Хайбер-Пахтунхвы; подрядчик не выбран"
     },
     {
@@ -2206,7 +2344,7 @@
       "who": "NHA; генподрядчик — China State Construction (CSCEC)"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "PK"
       ],
@@ -2216,6 +2354,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Старт сдвинут на январь 2027; P3A одобрил ГЧП участков I–II"
         }
       ],
       "id": "pk-a-m6",
@@ -2228,19 +2371,23 @@
       "route": "Суккур – Навабшах – Тандо-Адам – Хайдарабад",
       "sources": [
         {
-          "t": "PakWheels: M-6 from November 2026",
-          "u": "https://www.pakwheels.com/blog/m6-motorway-work-november-2026/"
-        },
-        {
           "t": "Motorways of Pakistan — Wikipedia",
           "u": "https://en.wikipedia.org/wiki/Motorways_of_Pakistan"
+        },
+        {
+          "t": "Dawn: P3A approves PPP for M-6 sections I–II (19.11.2026)",
+          "u": "https://www.dawn.com/news/2045508"
+        },
+        {
+          "t": "PakWheels: M-6 start expected January 2027 (11.12.2026)",
+          "u": "https://www.pakwheels.com/blog/m-6-motorway-construction-expected-to-begin-in-january-2027/"
         }
       ],
       "status": "plan",
       "sub": "Шестиполосная, 5 участков",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Старт ноябрь 2026; тендер I–II 06.11.2026; ввод ≈2029",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "18.11.2026 P3A одобрил ГЧП для участков I–II (121 км); 11.12.2026 министр: старт ожидается в январе 2027; ввод ≈2029",
       "who": "NHA; подрядчики не выбраны; участки I–II — ГЧП"
     },
     {
@@ -2702,7 +2849,7 @@
       "who": "Türkmendemirýollary"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "TM"
       ],
@@ -2712,6 +2859,11 @@
           "at": "2026-10-20T11:30:00Z",
           "by": "Claude",
           "what": "Первичное заполнение по открытым источникам"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Тендер на 5 подъездных дорог и мосты"
         }
       ],
       "id": "tm-a-at",
@@ -2726,13 +2878,17 @@
         {
           "t": "Ashgabat–Turkmenabat Motorway — Wikipedia",
           "u": "https://en.wikipedia.org/wiki/Ashgabat%E2%80%93Turkmenabat_Motorway"
+        },
+        {
+          "t": "Ashgabat Times: five access roads and bridges (09.12.2026)",
+          "u": "https://ashgabattimes.com/index.php/en/2026/12/five-access-roads-and-new-bridges-will-be-built-for-the-ashgabat-turkmenabat-high-way-in-turkmenistan/"
         }
       ],
       "status": "ok",
       "sub": "Шестиполосная, три участка",
-      "updatedAt": "2026-10-20T11:30:00Z",
-      "updatedBy": "Claude",
-      "when": "Ашхабад – Теджен 10.2021, Теджен – Мары 04.2024, Мары – Туркменабат 10.04.2026",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Ашхабад – Теджен 10.2021, Теджен – Мары 04.2024, Мары – Туркменабат 10.04.2026; 08.12.2026 тендер на 5 подъездных дорог и мосты",
       "who": "ЗАО Türkmenawtoban; субподрядчики Nusaýýollary, Edermen, Altyn Nesil; контроль — VCE (Австрия)"
     },
     {
@@ -2839,7 +2995,7 @@
       "who": "—"
     },
     {
-      "checked": "2026-10",
+      "checked": "2026-12",
       "countries": [
         "OT"
       ],
@@ -2854,11 +3010,16 @@
           "at": "2026-10-20T13:40:00Z",
           "by": "Claude",
           "what": "Статус: запущена 15.10.2026"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Испытания и план выручки CaspiLink; проектная длина 380 км, оговорка про 390"
         }
       ],
       "id": "ot-f-kzaz",
       "km": 380,
-      "kmText": "380",
+      "kmText": "380 (в 10.2026 называли 390)",
       "kz": true,
       "mode": "fiber",
       "money": "$50,6 млн (по данным 2025; официально не раскрыто)",
@@ -2880,13 +3041,25 @@
         {
           "t": "Qazinform: Tokayev, Aliyev launch line",
           "u": "https://qazinform.com/news/tokayev-aliyev-launch-trans-caspian-fiber-optic-line-9c3990"
+        },
+        {
+          "t": "Eurasianet: primary tests, no traffic figures (24.11.2026)",
+          "u": "https://eurasianet.org/commentary-azerbaijan-and-kazakhstan-launch-trans-caspian-digital-cable"
+        },
+        {
+          "t": "Profit.kz: выручка CaspiLink ≈$130 млн за 10 лет (11.12.2026)",
+          "u": "https://profit.kz/news/76676/Kazakhtelekom-zarabotaet-na-kabele-cherez-Kaspiyskoe-more-130-mln-vmeste-s-partnerom/"
+        },
+        {
+          "t": "RTVI: министр Мадиев — проложено 390 км (14.12.2026)",
+          "u": "https://www.rtvi.com/news/kazahstan-stroit-czifrovoj-shelkovyj-put-cherez-kaspij/"
         }
       ],
       "status": "ok",
       "sub": "Выход Центральной Азии в Европу в обход России",
-      "updatedAt": "2026-10-20T13:40:00Z",
-      "updatedBy": "Claude",
-      "when": "Кабель уложен 05.08.2026; запущена 15.10.2026 президентами Казахстана и Азербайджана; ≥400 Тбит/с",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "when": "Кабель уложен 05.08.2026; запущена 15.10.2026 президентами Казахстана и Азербайджана; ≥400 Тбит/с; 11.2026: идут первичные испытания, данных о трафике нет; 11.12.2026: план выручки CaspiLink ≈$130 млн за 10 лет",
       "who": "CaspiLink (Казахтелеком + AzerTelecom)"
     },
     {
@@ -3157,22 +3330,31 @@
       "gauge": "",
       "who": "Правительство Афганистана",
       "money": ">$13 млн",
-      "when": "Работы возобновлены 26.04.2026, срок ≈22 месяца; переход Торкхам закрыт для торговли",
+      "when": "Работы возобновлены 26.04.2026, срок ≈22 месяца; переход Торкхам закрыт для торговли; на 12.12.2026 граница по-прежнему закрыта для торговли",
       "kz": false,
       "sources": [
         {
           "t": "Xinhua (04.2026)",
           "u": "https://english.news.cn/20260426/5dc415922b7841f4807baf9e36a24f97/c.html"
+        },
+        {
+          "t": "Profit: border stays closed (12.12.2026)",
+          "u": "https://profit.pakistantoday.com.pk/2026/12/12/pakistans-exports-to-afghanistan-fall-by-dollar13-billion-amid-prolonged-border-closure"
         }
       ],
-      "checked": "2026-10",
-      "updatedAt": "2026-10-20T13:40:00Z",
-      "updatedBy": "Claude",
+      "checked": "2026-12",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
       "history": [
         {
           "at": "2026-10-20T13:40:00Z",
           "by": "Claude",
           "what": "Добавлено по отчёту от 20.10.2026"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Закрытие перехода Торкхам для торговли подтверждено на 12.12.2026"
         }
       ]
     },
@@ -3192,7 +3374,7 @@
       "kmText": "≈560 по АФ (не проверено)",
       "gauge": "",
       "who": "DABS; подрядчики проекта",
-      "money": "$1,2 млрд; ВБ (IDA, платежи через офшорные счета), IsDB",
+      "money": "$1,2 млрд; ВБ (IDA, платежи через офшорные счета), IsDB; Пакистанская часть: пересмотренный PC-I 120,59 млрд рупий (+158%), признана финансово нежизнеспособной сама по себе (The Nation, 14.12.2026)",
       "when": "Возобновлена 12.2024; ≈70% (DABS, 10.2026); ввод — конец 2027 / 03.2028",
       "kz": false,
       "sources": [
@@ -3203,16 +3385,25 @@
         {
           "t": "TOLOnews (10.2026)",
           "u": "https://www.tolonews.com/node/201164"
+        },
+        {
+          "t": "The Nation: Pakistan CASA-1000 cost +158% (14.12.2026)",
+          "u": "https://www.nation.com.pk/14-Dec-2026/pakistan-s-casa-1000-portion-cost-surges-158-percent-project-declared-financially-viable"
         }
       ],
-      "checked": "2026-10",
-      "updatedAt": "2026-10-20T13:40:00Z",
-      "updatedBy": "Claude",
+      "checked": "2026-12",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
       "history": [
         {
           "at": "2026-10-20T13:40:00Z",
           "by": "Claude",
           "what": "Добавлено по отчёту от 20.10.2026"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Пакистанская часть: PC-I 120,59 млрд рупий (+158%)"
         }
       ]
     },
@@ -3271,22 +3462,35 @@
       "gauge": "",
       "who": "Türkmenenergogurluşyk; DABS",
       "money": "Туркменистан; интерес иностранных инвесторов",
-      "when": "ПС Нур-уль-Джихад (Герат) — 09.2024; соглашение о 220 кВ Мары – Герат — 01.2026; 09.2026 переговоры об ускорении",
+      "when": "ПС Нур-уль-Джихад (Герат) — 09.2024; соглашение о 220 кВ Мары – Герат — 01.2026; 09.2026 переговоры об ускорении; 10–11.12.2026 Turkmenenergo и DABS договорились ускорить линию 500 кВ и подстанции в Герате",
       "kz": false,
       "sources": [
         {
           "t": "nCa: TAP power line progress (08.2026)",
           "u": "https://www.newscentralasia.net/2026/08/22/turkmenistan-afghanistan-pakistan-power-transmission-project-progress-and-prospects/"
+        },
+        {
+          "t": "Arzuw: ускорение линии 500 кВ (11.12.2026)",
+          "u": "https://arzuw.news/en/turkmenistan-afghanistan-agree-to-speed-up-500-kv-power-line"
+        },
+        {
+          "t": "Times of Central Asia: electricity exports to Afghanistan (11.12.2026)",
+          "u": "https://timesca.com/turkmenistan-looks-to-expand-electricity-exports-to-afghanistan/"
         }
       ],
-      "checked": "2026-10",
-      "updatedAt": "2026-10-20T13:40:00Z",
-      "updatedBy": "Claude",
+      "checked": "2026-12",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
       "history": [
         {
           "at": "2026-10-20T13:40:00Z",
           "by": "Claude",
           "what": "Добавлено по отчёту от 20.10.2026"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Договорённость ускорить линию 500 кВ и подстанции в Герате"
         }
       ]
     },
@@ -3341,22 +3545,47 @@
       "gauge": "",
       "who": "TAPI Pipeline Co. во главе с Türkmengaz",
       "money": "Туркменистан; интерес Саудовской Аравии (02.2026)",
-      "when": "09.2026: ≈80% — 122,3 км сварено, 71,5 км уложено; дальше Герата стройки нет",
+      "when": "24.11.2026: 90%, 136 км; 28.11.2026: 142,9 км (~92%); 15–17.12.2026: укладка на 153 км завершена; засыпка и испытания продолжаются, станция в Гузаре 55% (29.11); первый газ в Герат ожидается в начале 2027",
       "kz": false,
       "sources": [
         {
           "t": "IntelliNews: Herat section of TAPI reaches 80%",
           "u": "https://www.intellinews.com/herat-section-of-afghanistan-s-tapi-pipeline-reaches-80-completion-468033/"
+        },
+        {
+          "t": "TOLOnews: TAPI Herat 90%, 136 км (24.11.2026)",
+          "u": "https://www.tolonews.com/business-201724"
+        },
+        {
+          "t": "MoMP: Herat section near completion (28.11.2026)",
+          "u": "https://www.momp.gov.af/index.php/construction-works-herat-section-tapi-project-near-completion"
+        },
+        {
+          "t": "IntelliNews: pipe-laying on Afghan section completed (15.12.2026)",
+          "u": "https://www.intellinews.com/turkmenistan-reports-completing-pipe-laying-on-afghan-tapi-section/"
+        },
+        {
+          "t": "Ariana: laying finished, backfill and tests continue (17.12.2026)",
+          "u": "https://ariananews.co/en/news/tapi-pipeline-reaches-herat-as-final-technical-work-continues/"
+        },
+        {
+          "t": "IntelliNews: first gas to Herat expected early 2027 (26.11.2026)",
+          "u": "https://www.intellinews.com/turkmenistan-bets-tapi-gas-link-to-afghanistan-s-herat-will-win-over-lenders-488694/"
         }
       ],
-      "checked": "2026-10",
-      "updatedAt": "2026-10-20T13:40:00Z",
-      "updatedBy": "Claude",
+      "checked": "2026-12",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
       "history": [
         {
           "at": "2026-10-20T13:40:00Z",
           "by": "Claude",
           "what": "Добавлено по отчёту от 20.10.2026"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Укладка 153 км завершена (15–17.12.2026); статус оставлен «строится» — объект не введён"
         }
       ]
     },
@@ -3376,22 +3605,31 @@
       "gauge": "",
       "who": "TAPI Pipeline Co.",
       "money": "Финансирование участков в АФ и ПК не подтверждено",
-      "when": "Цена газа и условия отбора не согласованы (08.2026); граница ПК – АФ закрыта",
+      "when": "Цена газа и условия отбора не согласованы (08.2026); граница ПК – АФ закрыта; продолжение к Кандагару — приоритет Туркменистана на 2027, финансирование не определено (Eurasianet, 13.11.2026)",
       "kz": false,
       "sources": [
         {
           "t": "МИД Туркменистана (10.2025)",
           "u": "https://www.mfa.gov.tm/en/news/5629"
+        },
+        {
+          "t": "Eurasianet: TAPI beyond Herat unfunded (13.11.2026)",
+          "u": "https://eurasianet.org/tapi-pipeline-construction-may-fulfill-2026-plan"
         }
       ],
-      "checked": "2026-10",
-      "updatedAt": "2026-10-20T13:40:00Z",
-      "updatedBy": "Claude",
+      "checked": "2026-12",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
       "history": [
         {
           "at": "2026-10-20T13:40:00Z",
           "by": "Claude",
           "what": "Добавлено по отчёту от 20.10.2026"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Продолжение к Кандагару — приоритет 2027, финансирование не определено"
         }
       ]
     },
@@ -3411,8 +3649,8 @@
       "kmText": "≈900 по АФ (проекты, по афганской стороне)",
       "gauge": "",
       "who": "Минтранс Казахстана, Узбекистана, Минэнерго ОАЭ",
-      "money": "ОАЭ — интерес к ТЭО и финансированию, сумм нет",
-      "when": "Меморандум 30.09.2026 (по другим данным 04.10.2026); до 10 млн т/год (оценка Казахстана)",
+      "money": "ОАЭ — интерес к ТЭО и финансированию, сумм нет; частное предложение GWM Capital — $4,1 млрд",
+      "when": "Меморандум 30.09.2026 (по другим данным 04.10.2026); до 10 млн т/год (оценка Казахстана); 20.11.2026: частное предложение GWM Capital — Мазари-Шариф – Герат – Кандагар – Спин-Болдак, $4,1 млрд, стройка 2027–2029",
       "kz": true,
       "sources": [
         {
@@ -3422,16 +3660,145 @@
         {
           "t": "The Media Line (10.2026)",
           "u": "https://themedialine.org/headlines/new-railway-corridor-through-afghanistan-to-connect-central-asia-with-pakistans-seaports/"
+        },
+        {
+          "t": "Times of Central Asia: GWM Capital proposal (20.11.2026)",
+          "u": "https://timesca.com/kazakhstans-trans-afghan-railway-plans-target-indian-ocean-ports/"
+        },
+        {
+          "t": "The Diplomat: CASA railway MoU has no route or cost (16.11.2026)",
+          "u": "https://thediplomat.com/2026/11/the-geopolitics-of-eurasias-newest-proposed-route-the-casa-railway-project/"
         }
       ],
-      "checked": "2026-10",
-      "updatedAt": "2026-10-20T13:40:00Z",
-      "updatedBy": "Claude",
+      "checked": "2026-12",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
       "history": [
         {
           "at": "2026-10-20T13:40:00Z",
           "by": "Claude",
           "what": "Добавлено по отчёту от 20.10.2026"
+        },
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Добавлено частное предложение GWM Capital на $4,1 млрд"
+        }
+      ]
+    },
+    {
+      "id": "ot-f-tmrb",
+      "mode": "fiber",
+      "status": "plan",
+      "countries": [
+        "TM",
+        "OT"
+      ],
+      "name": "ВОЛС Темирбаба – Бекдаш (Казахстан – Туркменистан)",
+      "sub": "Вторая линия; Бекдаш — прежнее имя Гарабогаза. В источниках 2025 года линия подземная, в 2026 — подводная",
+      "route": "Темирбаба – Бекдаш",
+      "km": 0,
+      "kmText": "н/д",
+      "gauge": "",
+      "who": "TNS-Plus, Turkmentelecom",
+      "money": "н/д",
+      "when": "Меморандум 25.11.2025; запуск в начале 2027 (24–25.11.2026)",
+      "kz": true,
+      "sources": [
+        {
+          "t": "Turkmenportal: запуск в начале 2027 (24.11.2026)",
+          "u": "https://turkmenportal.com/ru/news/107058-turkmenistan-i-kazahstan-v-nachale-2027-goda-zapustyat-novyy-kanal-peredachi-dannyh"
+        },
+        {
+          "t": "Interfax: Temirbaba–Bekdash early 2027 (25.11.2026)",
+          "u": "https://interfax.com/newsroom/top-stories/120021/"
+        },
+        {
+          "t": "business.com.tm: cross-border fiber MoU (25.11.2025)",
+          "u": "https://business.com.tm/post/14684/turkmenistan-and-kazakhstan-to-build-crossborder-fiberoptic-line"
+        }
+      ],
+      "checked": "2026-12",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "history": [
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Добавлено по отчёту от 18.12.2026"
+        }
+      ]
+    },
+    {
+      "id": "tm-a-ad",
+      "mode": "road",
+      "status": "build",
+      "countries": [
+        "TM"
+      ],
+      "name": "Автомагистраль Ашхабад – Дашогуз, 546 км",
+      "sub": "Звено коридора Север – Юг",
+      "route": "Ашхабад – Дашогуз",
+      "km": 546,
+      "kmText": "546",
+      "gauge": "",
+      "who": "—",
+      "money": "—",
+      "when": "Строительство начато 04.11.2026",
+      "kz": false,
+      "sources": [
+        {
+          "t": "nCa: groundbreaking Ashgabat–Dashoguz (05.11.2026)",
+          "u": "https://www.newscentralasia.net/2026/11/05/turkmenistan-breaks-ground-on-ashgabat-dashoguz-highway-and-two-industrial-plants-opens-section-of-caspian-kazakhstan-road/"
+        }
+      ],
+      "checked": "2026-12",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "history": [
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Добавлено по отчёту от 18.12.2026"
+        }
+      ]
+    },
+    {
+      "id": "tm-a-gbkz",
+      "mode": "road",
+      "status": "ok",
+      "countries": [
+        "TM",
+        "OT"
+      ],
+      "name": "Гарабогаз – граница Казахстана, 44 км",
+      "sub": "Участок трассы Туркменбаши – Гарабогаз – Казахстан, коридор Север – Юг",
+      "route": "Гарабогаз – Темирбаба",
+      "km": 44,
+      "kmText": "44",
+      "gauge": "",
+      "who": "—",
+      "money": "—",
+      "when": "Открыт 04.11.2026",
+      "kz": true,
+      "sources": [
+        {
+          "t": "Interfax: Garabogaz–Kazakhstan border section opens (05.11.2026)",
+          "u": "https://www.interfax.kz/en/news/83603"
+        },
+        {
+          "t": "nCa: Caspian–Kazakhstan road section opens (05.11.2026)",
+          "u": "https://www.newscentralasia.net/2026/11/05/turkmenistan-breaks-ground-on-ashgabat-dashoguz-highway-and-two-industrial-plants-opens-section-of-caspian-kazakhstan-road/"
+        }
+      ],
+      "checked": "2026-12",
+      "updatedAt": "2026-12-18T12:00:00Z",
+      "updatedBy": "Grok",
+      "history": [
+        {
+          "at": "2026-12-18T12:00:00Z",
+          "by": "Grok",
+          "what": "Добавлено по отчёту от 18.12.2026"
         }
       ]
     }
